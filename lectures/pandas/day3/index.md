@@ -1,4 +1,4 @@
-# pandas: Day 3
+# Pandas: Day 3
 
 ## Python Reading
 
